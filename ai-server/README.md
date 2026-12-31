@@ -33,7 +33,7 @@ ai-server/
 
 ## 설치
 
-Python 3.10 이상을 권장합니다. 【작성자 확인: 실제로 쓰는 Python 버전】
+Python 3.11에서 개발·테스트했습니다.
 
 ```bash
 python -m venv .venv
@@ -42,10 +42,14 @@ python -m venv .venv
 # macOS / Linux
 source .venv/bin/activate
 
+# GPU(CUDA 12.1)를 쓰는 경우, torch를 먼저 설치
+pip install torch==2.5.1 torchvision==0.20.1 --index-url https://download.pytorch.org/whl/cu121
+
+# 나머지 패키지 설치
 pip install -r requirements.txt
 ```
 
-GPU(CUDA)를 쓰려면 [PyTorch 공식 설치 안내](https://pytorch.org/get-started/locally/)에 맞춰 torch를 먼저 설치하세요. GPU가 없으면 CPU로 동작하지만 느립니다.
+CPU만 쓰는 환경은 첫 설치 줄 없이 `pip install -r requirements.txt`만 실행하면 됩니다. GPU가 없으면 CPU로 동작하지만 느립니다. YOLOE 실행 중 `clip` 관련 오류가 나면 `pip install git+https://github.com/ultralytics/CLIP.git`를 실행하세요.
 
 ### 모델 파일
 
