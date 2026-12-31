@@ -1,15 +1,18 @@
+# Python 3.11.7 환경에서 확인한 버전
+
 # --- Web server ---
-fastapi
-uvicorn
-python-multipart      # UploadFile/Form 요청 처리에 필요
+fastapi==0.136.1
+uvicorn==0.46.0
+python-multipart==0.0.29
 
 # --- Vision / ML ---
-torch
-torchvision
-transformers          # DINOv2 백본 로드 (AutoModel)
-ultralytics           # YOLOv8-seg(숟가락) + YOLOE(음식·그릇 분할)
+# CUDA 12.1용 torch는 README 안내대로 별도 인덱스에서 설치
+torch==2.5.1
+torchvision==0.20.1
+transformers==5.9.0
+ultralytics==8.4.51
 
 # --- Image processing ---
-opencv-python
-numpy
-pillow
+opencv-python==4.13.0.92
+numpy==2.4.4
+pillow==12.2.0
