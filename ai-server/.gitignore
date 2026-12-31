@@ -1,0 +1,19 @@
+__pycache__/
+*.pyc
+.idea/
+.venv/
+venv/
+.env
+
+# 모델 가중치는 용량이 커서 제외 (학습된 분류 헤드는 예외로 포함)
+*.pt
+*.ts
+mobileclip*
+weights/
+!dinov2_food_classifier.pth
+
+# 데이터셋
+dataset/
+data/
+*.jpg
+*.png
