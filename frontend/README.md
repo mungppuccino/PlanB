@@ -17,8 +17,8 @@
 ## 기술 스택
 
 - Swift 5, SwiftUI
-- 최소 iOS 18.5, Xcode 16 이상 【작성자 확인: 실제로 빌드한 Xcode 버전】
-- 외부 라이브러리 없음 (Swift Package·CocoaPods 미사용) 【작성자 확인】
+- 최소 iOS 18.5, Xcode 26.6에서 빌드·테스트
+- 외부 라이브러리 없음 (Swift Package 미사용, 애플 기본 프레임워크만 사용)
 
 ## 폴더 구성
 
